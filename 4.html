@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .main {
+        height: 400px;
+        width: 600px;
+        border-radius: 10px;
+      }
+      #img1 {
+        height: 100%;
+        width: 100%;
+        border-radius: 10px;
+      }
+      button {
+        color: white;
+        background-color: black;
+        border-radius: 10px;
+        padding: 10px 21px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <img
+        id="img1"
+        src="https://images.unsplash.com/photo-1500622944204-b135684e99fd?q=80&w=1461&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      />
+    </div>
+    <button onclick="Previous()">Previous</button>
+    <button onclick="Next()">Next</button>
+  </body>
+  <script>
+    let array = [
+      "https://images.unsplash.com/reserve/bOvf94dPRxWu0u3QsPjF_tree.jpg?q=80&w=1176&auto=format&fit=crop&ixlib=rb-410ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1546587348-d12660c30c50?q=80&w=1174&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1519092503391-16a955fda811?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://images.unsplash.com/photo-1539667468225-eebb663053e6?q=80&w=1117&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://plus.unsplash.com/premium_photo-1666896192348-dbd2afd19b07?q=80&w=1075&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    ];
+
+    let img = document.getElementById("img1");
+    count = 0;
+    function Next() {
+      if (count >= 4) {
+        return;
+      }
+      count += 1;
+      img.src = array[count];
+    }
+    function Previous() {
+      if (count == 0) {
+        return;
+      }
+      count -= 1;
+      img.src = array[count];
+    }
+  </script>
+</html>

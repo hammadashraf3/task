@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    #box1 {
+      height: 200px;
+      background-color: black;
+      width: 200px;
+    }
+  </style>
+  <body>
+    <h1 id="heading">Start</h1>
+    <button onclick="Change()">Change</button>
+
+    <!-- task 7 -->
+
+    <div id="box">
+      <p>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Impedit vitae
+        quibusdam aliquid pariatur tempore enim odit quo. Quas dolores laborum
+        sint assumenda ipsum error at amet nostrum unde corrupti iusto
+        aspernatur asperiores facere, quidem libero optio omnis laboriosam ullam
+        molestiae provident? Voluptate nemo enim laboriosam, omnis earum
+        expedita itaque dolorum!
+      </p>
+      <button onclick="change()">Bg change</button>
+    </div>
+
+    <!-- task 8 -->
+    <div class="main">
+      <input type="text" id="input" />
+      <button onclick="sumbit()">Sumbit</button>
+    </div>
+
+    <!-- task 9 -->
+    <div onclick="none()" id="box1"></div>
+
+    <!-- task10 -->
+
+    <button onclick="Create()">Create</button>
+    <div id="abc"></div>
+  </body>
+  <script>
+    let heading = document.getElementById("heading");
+
+    function Change() {
+      heading.innerText = "Finish";
+    }
+
+    // task 7
+
+    let box = document.getElementById("box");
+
+    function change() {
+      box.style.backgroundColor = "red";
+    }
+
+    // task 8
+
+    let input = document.getElementById("input");
+
+    function sumbit() {
+      alert(input.value);
+      input.value = "";
+    }
+
+    // task 9
+    let box1 = document.getElementById("box1");
+
+    function none() {
+      box1.style.display = "none";
+    }
+
+    // task 10
+
+    function Create() {
+      abc = document.getElementById("abc");
+      let paragraph = document.createElement("p");
+      paragraph.innerText = "Hello World";
+      abc.appendChild(paragraph);
+    }
+  </script>
+</html>
